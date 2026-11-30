@@ -18,15 +18,23 @@ Também atuo com tecnologias Front-end, especialmente Angular, TypeScript e Ioni
 
 **Back-end**
 
-`C#` `.NET` `ASP.NET Core MVC` `Entity Framework Core` `Dapper` `LINQ`
+<img src="https://skillicons.dev/icons?i=cs,dotnet" />
+
+`ASP.NET Core MVC` · `Entity Framework Core` · `Dapper` · `LINQ`
 
 **Front-end**
 
-`Angular` `TypeScript` `JavaScript` `Ionic` `HTML` `CSS`
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css" />
+<img src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white" />
 
-**Banco de dados e ferramentas**
+**Banco de dados**
 
-`SQL Server` `PostgreSQL` `Git` `Docker`
+<img src="https://skillicons.dev/icons?i=postgres" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+
+**Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=git,docker,visualstudio" />
 
 ### Atualmente evoluindo em
 
